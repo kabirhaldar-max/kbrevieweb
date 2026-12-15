@@ -107,29 +107,35 @@ button:disabled { opacity: 0.6; cursor: wait; }
   flex: 1 1 0;
 }
 .brand img {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   border-radius: 10px;
+  background: #fff;
+  border: 1px solid rgba(12, 32, 33, 0.08);
   box-shadow: var(--shadow-sm);
+  object-fit: contain;
 }
 .brand b, .brand small { display: block; }
 .brand b {
-  font-family: "Barlow Condensed", Barlow, sans-serif;
-  font-size: 1.65rem;
-  line-height: 0.94;
-  letter-spacing: 0.03em;
-  font-weight: 800;
-  color: #0C2021;
+  font-family: "Instrument Sans", Barlow, sans-serif;
+  font-size: 1.38rem;
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+  font-weight: 700;
+  color: #112539;
 }
-.brand b em, .foot-brand em {
+.brand b em {
   font-style: normal;
-  color: #468381;
+  color: #f65909;
 }
-.foot-brand em { color: #6BA9A7; }
+.foot-brand em {
+  font-style: normal;
+  color: #ff762b;
+}
 .brand small {
   margin-top: 3px;
-  font-size: 0.62rem;
-  letter-spacing: 0.18em;
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
   font-weight: 700;
   color: var(--muted);
 }
@@ -1453,6 +1459,41 @@ select {
 .story-layout .prose > p + p { margin-top: 18px; }
 .small-head { margin-bottom: 10px; }
 
+.about-brand-banner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 28px;
+  margin: 18px 0 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.about-brand-banner img {
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+  object-fit: contain;
+}
+.about-brand-banner .page-lead {
+  padding: 0;
+}
+@media (max-width: 640px) {
+  .about-brand-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  .about-brand-banner img {
+    width: 104px;
+    height: 104px;
+  }
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1965,12 +2006,32 @@ select {
 .foot-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-family: "Barlow Condensed", Barlow, sans-serif;
-  font-weight: 800;
-  font-size: 1.4rem;
-  letter-spacing: 0.02em;
+  gap: 11px;
   color: #fff;
+}
+.foot-brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  object-fit: contain;
+}
+.foot-brand b, .foot-brand small { display: block; }
+.foot-brand b {
+  font-family: "Instrument Sans", Barlow, sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: #fff;
+}
+.foot-brand small {
+  margin-top: 2px;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: rgba(246, 232, 208, 0.72);
 }
 .foot-caption {
   margin-top: 8px;

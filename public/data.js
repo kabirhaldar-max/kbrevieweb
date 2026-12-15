@@ -1,4 +1,4 @@
-// Project and company intelligence for the 8 December 2026 edition of Span Review.
+// Project and company intelligence for the 8 December 2026 edition of tprpindia.com.
 const sources = {
   skanskaSite: ['Skanska AB · Official Corporate & Project Releases', 'https://www.skanska.com/'],
   strabagSite: ['STRABAG SE · Official Newsroom & Civil Portfolio', 'https://www.strabag.com/'],

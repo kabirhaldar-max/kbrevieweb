@@ -99,7 +99,7 @@ const readerReviews = (function () {
   const ratingInfo = r => ratingMeta[Math.min(5, Math.max(1, Math.round(Number(r) || 3)))] || ratingMeta[3];
   const initials = name => {
     const parts = String(name || '').trim().split(/\s+/).filter(Boolean);
-    if (!parts.length) return 'SR';
+    if (!parts.length) return 'TP';
     if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
   };
